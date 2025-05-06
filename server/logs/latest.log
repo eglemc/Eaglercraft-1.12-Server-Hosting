@@ -1,0 +1,153 @@
+[20:29:55] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[20:29:55] [Server thread/INFO]: Loading properties
+[20:29:55] [Server thread/INFO]: Default game type: SURVIVAL
+[20:29:55] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[20:29:56] [Server thread/INFO]: Debug logging is disabled
+[20:29:56] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[20:29:56] [Server thread/INFO]: Using 4 threads for Netty based IO
+[20:29:56] [Server thread/INFO]: Generating keypair
+[20:29:56] [Server thread/INFO]: Starting Minecraft server on *:25565
+[20:29:57] [Server thread/INFO]: Using epoll channel type
+[20:29:57] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[20:29:57] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:29:57] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:29:57] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[20:29:57] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:29:57] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[20:29:57] [Server thread/INFO]: Preparing level "world"
+[20:29:57] [Server thread/INFO]: -------- World Settings For [world] --------
+[20:29:57] [Server thread/INFO]: Mob Spawn Range: 4
+[20:29:57] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:29:57] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:29:57] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:29:57] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:29:57] [Server thread/INFO]: Random Lighting Updates: false
+[20:29:57] [Server thread/INFO]: Structure Info Saving: true
+[20:29:57] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:29:57] [Server thread/INFO]: Max TNT Explosions: 100
+[20:29:57] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:29:57] [Server thread/INFO]: View Distance: 5
+[20:29:57] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:29:57] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:29:57] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:29:57] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:29:57] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:29:57] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:29:57] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:29:58] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[20:29:58] [Server thread/INFO]: Mob Spawn Range: 4
+[20:29:58] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:29:58] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:29:58] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:29:58] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:29:58] [Server thread/INFO]: Random Lighting Updates: false
+[20:29:58] [Server thread/INFO]: Structure Info Saving: true
+[20:29:58] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:29:58] [Server thread/INFO]: Max TNT Explosions: 100
+[20:29:58] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:29:58] [Server thread/INFO]: View Distance: 5
+[20:29:58] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:29:58] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:29:58] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:29:58] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:29:58] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:29:58] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:29:58] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:29:59] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[20:29:59] [Server thread/INFO]: Mob Spawn Range: 4
+[20:29:59] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:29:59] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:29:59] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:29:59] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:29:59] [Server thread/INFO]: Random Lighting Updates: false
+[20:29:59] [Server thread/INFO]: Structure Info Saving: true
+[20:29:59] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:29:59] [Server thread/INFO]: Max TNT Explosions: 100
+[20:29:59] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:29:59] [Server thread/INFO]: View Distance: 5
+[20:29:59] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:29:59] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:29:59] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:29:59] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:29:59] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:29:59] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:29:59] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:29:59] [Server thread/INFO]: Preparing start region for level 0 (Seed: -3741894379054671474)
+[20:30:01] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:02] [Server thread/INFO]: Preparing spawn area: 4%
+[20:30:03] [Server thread/INFO]: Preparing start region for level 1 (Seed: -3741894379054671474)
+[20:30:03] [Server thread/INFO]: Preparing start region for level 2 (Seed: -3741894379054671474)
+[20:30:03] [Server thread/INFO]: Done (6.355s)! For help, type "help" or "?"
+[20:30:03] [Server thread/INFO]: Timings Reset
+[20:30:33] [User Authenticator #1/INFO]: UUID of player Landon is 403da173-1b46-3c8c-8fdf-c7eeb90ee672
+[20:30:34] [Server thread/INFO]: Landon[/0:0:0:0:0:0:0:1%0:32922] logged in with entity id 70 at ([world]296.18771923133824, 71.0, 239.67603776874586)
+[20:33:37] [Server thread/INFO]: Landon has made the advancement [Monster Hunter]
+[20:37:40] [Server thread/INFO]: Landon lost connection: Disconnected
+[20:37:40] [Server thread/INFO]: Landon left the game
+[20:38:24] [User Authenticator #2/INFO]: UUID of player Landon is 403da173-1b46-3c8c-8fdf-c7eeb90ee672
+[20:38:25] [Server thread/INFO]: Landon[/0:0:0:0:0:0:0:1%0:41436] logged in with entity id 6701 at ([world]186.56350703779694, 76.0, 184.14562594385546)
+[20:39:40] [Server thread/INFO]: Landon lost connection: Disconnected
+[20:39:40] [Server thread/INFO]: Landon left the game
+[20:40:02] [User Authenticator #3/INFO]: UUID of player Landon is 403da173-1b46-3c8c-8fdf-c7eeb90ee672
+[20:40:02] [Server thread/INFO]: Landon[/0:0:0:0:0:0:0:1%0:59916] logged in with entity id 6876 at ([world]233.69999998807907, 74.0, 248.33352378664227)
+[20:41:20] [User Authenticator #4/INFO]: UUID of player LeBron is 92c97a38-516d-3c04-9bed-ca71e99e9fba
+[20:41:20] [Server thread/INFO]: LeBron[/0:0:0:0:0:0:0:1%0:48512] logged in with entity id 6955 at ([world]206.5, 70.0, 254.5)
+[20:41:26] [Async Chat Thread - #0/INFO]: <Landon> lebron
+[20:41:34] [Async Chat Thread - #0/INFO]: <Landon> i love you lebron
+[20:41:48] [Async Chat Thread - #0/INFO]: <Landon> push t to chat
+[20:42:00] [Async Chat Thread - #0/INFO]: <Landon> come to 320 230
+[20:42:31] [Async Chat Thread - #0/INFO]: <LeBron> whats x y and z
+[20:42:43] [Async Chat Thread - #0/INFO]: <Landon> woah we the same
+[20:42:50] [Async Chat Thread - #0/INFO]: <LeBron> thats killer
+[20:42:53] [Async Chat Thread - #0/INFO]: <Landon> follow
+[20:44:22] [Async Chat Thread - #1/INFO]: <LeBron> Im gonna bring my Playstation Controller tomorow to connect
+[20:44:27] [Async Chat Thread - #1/INFO]: <LeBron> is that the strat?
+[20:44:33] [Async Chat Thread - #1/INFO]: <Landon> it doesnt work i dont thin
+[20:44:38] [Async Chat Thread - #1/INFO]: <LeBron> shucks
+[20:44:52] [Async Chat Thread - #1/INFO]: <Landon> freak house is right here
+[20:44:54] [Async Chat Thread - #1/INFO]: <LeBron> im sorry but im kind of a noob Im awful
+[20:45:00] [Async Chat Thread - #1/INFO]: <LeBron> yoooooo
+[20:45:06] [Async Chat Thread - #1/INFO]: <Landon> i call middle
+[20:45:18] [Async Chat Thread - #1/INFO]: <LeBron> i call top
+[20:45:26] [Async Chat Thread - #1/INFO]: <Landon> bottom :)
+[20:45:28] [Async Chat Thread - #1/INFO]: <LeBron> this is griffen
+[20:45:31] [Async Chat Thread - #1/INFO]: <LeBron> nigger
+[20:46:05] [Async Chat Thread - #1/INFO]: <Landon> i finding flowers for bed
+[20:46:43] [Async Chat Thread - #1/INFO]: <Landon> my bed pink
+[20:46:46] [Async Chat Thread - #1/INFO]: <LeBron> thats tuff
+[20:46:49] [Async Chat Thread - #1/INFO]: <LeBron> i want one
+[20:46:51] [Async Chat Thread - #1/INFO]: <Landon> i gtg
+[20:46:54] [Async Chat Thread - #1/INFO]: <LeBron> but blue
+[20:46:56] [Async Chat Thread - #1/INFO]: <LeBron> nooooo
+[20:47:03] [Async Chat Thread - #1/INFO]: <Landon> kiss kiss
+[20:47:05] [Server thread/INFO]: Landon lost connection: Disconnected
+[20:47:06] [Server thread/INFO]: Landon left the game
+[20:48:07] [Server thread/INFO]: LeBron lost connection: Disconnected
+[20:48:07] [Server thread/INFO]: LeBron left the game
