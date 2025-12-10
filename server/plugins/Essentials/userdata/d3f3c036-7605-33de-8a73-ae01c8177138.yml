@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765380627649
+  login: 1765380481135
+money: '0'
+last-account-name: LITTLEBRO
+logoutlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: 51.00897610295735
+  y: 64.0
+  z: 325.99743214512677
+  yaw: 353.1001892089844
+  pitch: 14.099991798400879
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.300000011920929
+  y: 64.0
+  z: 196.30000001192093
+  yaw: -51.75209045410156
+  pitch: 28.199983596801758

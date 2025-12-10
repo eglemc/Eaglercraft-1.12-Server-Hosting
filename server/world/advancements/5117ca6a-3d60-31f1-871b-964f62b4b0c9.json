@@ -1,0 +1,15 @@
+{
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2025-12-09 22:06:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "plains": "2025-12-09 22:05:39 +0000",
+      "roofed_forest": "2025-12-09 22:05:34 +0000"
+    },
+    "done": false
+  }
+}

@@ -1,0 +1,230 @@
+[16:05:53] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[16:05:53] [Server thread/INFO]: Loading properties
+[16:05:53] [Server thread/INFO]: Default game type: SURVIVAL
+[16:05:53] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[16:05:53] [Server thread/INFO]: Debug logging is disabled
+[16:05:53] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:05:53] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:05:53] [Server thread/INFO]: Generating keypair
+[16:05:54] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:05:54] [Server thread/INFO]: Using epoll channel type
+[16:05:54] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[16:05:54] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[16:05:54] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[16:05:54] [Server thread/WARN]: Server permissions file permissions.yml is not valid YAML.
+java.lang.ClassCastException: class java.lang.String cannot be cast to class java.util.Map (java.lang.String and java.util.Map are in module java.base of loader 'bootstrap')
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadCustomPermissions(CraftServer.java:846) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:337) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:223) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:616) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+[16:05:54] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:05:54] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:05:54] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:05:54] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:05:54] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[16:05:54] [Server thread/INFO]: Preparing level "world"
+[16:05:54] [Server thread/INFO]: -------- World Settings For [world] --------
+[16:05:54] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:05:54] [Server thread/INFO]: Random Lighting Updates: false
+[16:05:54] [Server thread/INFO]: Structure Info Saving: true
+[16:05:54] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:05:54] [Server thread/INFO]: Max TNT Explosions: 100
+[16:05:54] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:05:54] [Server thread/INFO]: Mob Spawn Range: 4
+[16:05:54] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:05:54] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:05:54] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:05:54] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:05:54] [Server thread/INFO]: View Distance: 5
+[16:05:54] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:05:54] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:05:54] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:05:54] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:05:54] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:05:54] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[16:05:54] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:05:54] [Server thread/INFO]: Random Lighting Updates: false
+[16:05:54] [Server thread/INFO]: Structure Info Saving: true
+[16:05:54] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:05:54] [Server thread/INFO]: Max TNT Explosions: 100
+[16:05:54] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:05:54] [Server thread/INFO]: Mob Spawn Range: 4
+[16:05:54] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:05:54] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:05:54] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:05:54] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:05:54] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:05:54] [Server thread/INFO]: View Distance: 5
+[16:05:54] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:05:54] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:05:54] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:05:54] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:05:54] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:05:55] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[16:05:55] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:05:55] [Server thread/INFO]: Random Lighting Updates: false
+[16:05:55] [Server thread/INFO]: Structure Info Saving: true
+[16:05:55] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:05:55] [Server thread/INFO]: Max TNT Explosions: 100
+[16:05:55] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:05:55] [Server thread/INFO]: Mob Spawn Range: 4
+[16:05:55] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:05:55] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:05:55] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:05:55] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:05:55] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:05:55] [Server thread/INFO]: View Distance: 5
+[16:05:55] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:05:55] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:05:55] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:05:55] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:05:55] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:05:55] [Server thread/INFO]: Preparing start region for level 0 (Seed: -5783605941871457646)
+[16:05:56] [Server thread/INFO]: Preparing spawn area: 12%
+[16:05:56] [Server thread/INFO]: Preparing start region for level 1 (Seed: -5783605941871457646)
+[16:05:56] [Server thread/INFO]: Preparing start region for level 2 (Seed: -5783605941871457646)
+[16:05:56] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[16:05:56] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[16:05:56] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for MaterialTagProvider, but it is nullable
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for SignDataProvider, but it is nullable
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Reflection Persistent Data Container Provider as the provider for PersistentDataProvider
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for SerializationProvider, but it is nullable
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for TickCountProvider, but it is nullable
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Fixed Height World Info Provider as the provider for WorldInfoProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for ContainerProvider, but it is nullable
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Reflection Server State Provider as the provider for ServerStateProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Legacy Banner Meta Provider as the provider for BannerDataProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected 1.9-1.12.2 Spawn Egg Provider as the provider for SpawnEggProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Legacy Damage Event Provider as the provider for DamageEventProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[16:05:56] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[16:05:56] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[16:05:57] [Server thread/INFO]: [Essentials] Loaded 853 items from items.csv.
+[16:05:57] [Server thread/INFO]: [Essentials] Using locale en
+[16:05:57] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[16:05:57] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[16:05:57] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[16:05:57] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[16:05:57] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[16:05:57] [Server thread/INFO]: [AuthMe] No supported permissions system found! Permissions are disabled!
+[16:05:58] [Server thread/INFO]: [AuthMe] Hooked successfully into Essentials
+[16:05:58] [Server thread/INFO]: [AuthMe] Essentials spawn file not found: '/workspaces/Eaglercraft-1.12-Server-Hosting/server/plugins/Essentials/spawn.yml'
+[16:05:58] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[16:05:58] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[16:05:58] [Server thread/INFO]: Done (4.077s)! For help, type "help" or "?"
+[16:05:58] [Server thread/INFO]: Timings Reset
+[16:05:58] [Craft Scheduler Thread - 1/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[16:05:58] [Craft Scheduler Thread - 1/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[16:05:58] [Craft Scheduler Thread - 3/INFO]: [Essentials] Fetching version information...
+[16:05:58] [Craft Scheduler Thread - 1/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[16:05:58] [Craft Scheduler Thread - 1/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[16:05:59] [User Authenticator #1/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:05:59] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@28dbc447[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:58706): You are not whitelisted on this server!
+[16:05:59] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@28dbc447[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:58706): You are not whitelisted on this server!
+[16:05:59] [Server thread/INFO]: com.mojang.authlib.GameProfile@28dbc447[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:58706) lost connection: You are not whitelisted on this server!
+[16:07:02] [User Authenticator #2/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:07:02] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@15b4f29d[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36234): You are not whitelisted on this server!
+[16:07:02] [Server thread/INFO]: com.mojang.authlib.GameProfile@15b4f29d[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36234) lost connection: You are not whitelisted on this server!
+[16:07:10] [User Authenticator #2/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:07:10] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@6acaa839[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:50022): You are not whitelisted on this server!
+[16:07:10] [Server thread/INFO]: com.mojang.authlib.GameProfile@6acaa839[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:50022) lost connection: You are not whitelisted on this server!
+[16:07:22] [User Authenticator #2/INFO]: UUID of player Ecaj is 13a5e906-b91f-3791-a677-f8c5fc816d90
+[16:07:22] [Server thread/INFO]: Ecaj[/0:0:0:0:0:0:0:1%0:55262] logged in with entity id 93 at ([world]-15.454073508501574, 12.0, 1.7482167763933782)
+[16:07:29] [Server thread/INFO]: Ecaj lost connection: Disconnected
+[16:07:29] [Server thread/INFO]: Ecaj left the game
+[16:07:40] [User Authenticator #2/INFO]: UUID of player Cody_Meep is a82f9e7c-32b5-321c-b06b-25e8faf1f562
+[16:07:40] [Server thread/INFO]: Cody_Meep[/0:0:0:0:0:0:0:1%0:34630] logged in with entity id 133 at ([world]33.6446845257436, 69.0, 227.69999998807907)
+[16:07:46] [Craft Scheduler Thread - 6/INFO]: [AuthMe] Cody_Meep logged in 0:0:0:0:0:0:0:1%0
+[16:07:48] [User Authenticator #2/INFO]: UUID of player Ecaj is 13a5e906-b91f-3791-a677-f8c5fc816d90
+[16:07:49] [Server thread/INFO]: Ecaj[/0:0:0:0:0:0:0:1%0:37368] logged in with entity id 223 at ([world]-15.454073508501574, 12.0, 1.7482167763933782)
+[16:07:59] [Craft Scheduler Thread - 8/INFO]: [AuthMe] Ecaj logged in 0:0:0:0:0:0:0:1%0
+[16:08:03] [User Authenticator #2/INFO]: UUID of player Taggert is 5328d1ba-8a4b-3add-9939-fd95814c959f
+[16:08:03] [Server thread/INFO]: Taggert[/0:0:0:0:0:0:0:1%0:43236] logged in with entity id 310 at ([world]0.4636000311597699, 68.0, 181.70843195745064)
+[16:08:11] [User Authenticator #2/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:08:11] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@301a348f[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:33630): You are not whitelisted on this server!
+[16:08:11] [Server thread/INFO]: com.mojang.authlib.GameProfile@301a348f[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:33630) lost connection: You are not whitelisted on this server!
+[16:08:17] [Craft Scheduler Thread - 8/INFO]: [AuthMe] Taggert logged in 0:0:0:0:0:0:0:1%0
+[16:08:23] [User Authenticator #2/INFO]: UUID of player ABE is 87f6eb20-dc8d-3fb0-b19d-5d6da6872ef6
+[16:08:23] [Server thread/INFO]: ABE[/0:0:0:0:0:0:0:1%0:58566] logged in with entity id 365 at ([world]5.006258696808341, 75.0, 252.2711829277439)
+[16:08:36] [Craft Scheduler Thread - 12/INFO]: [AuthMe] ABE logged in 0:0:0:0:0:0:0:1%0
+[16:08:48] [User Authenticator #2/INFO]: UUID of player Kdis is 5737757b-181b-37af-9935-bc3124a5ec74
+[16:08:48] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@40c25433[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:55236): You are not whitelisted on this server!
+[16:08:48] [Server thread/INFO]: com.mojang.authlib.GameProfile@40c25433[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:55236) lost connection: You are not whitelisted on this server!
+[16:09:10] [Server thread/INFO]: ABE lost connection: Disconnected
+[16:09:10] [Server thread/INFO]: ABE left the game
+[16:09:35] [User Authenticator #2/INFO]: UUID of player Kdis is 5737757b-181b-37af-9935-bc3124a5ec74
+[16:09:35] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@6c1bfa7a[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36624): You are not whitelisted on this server!
+[16:09:35] [Server thread/INFO]: com.mojang.authlib.GameProfile@6c1bfa7a[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36624) lost connection: You are not whitelisted on this server!
+[16:09:45] [User Authenticator #2/INFO]: UUID of player LITTLEBRO is d3f3c036-7605-33de-8a73-ae01c8177138
+[16:09:45] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@50b5894e[id=d3f3c036-7605-33de-8a73-ae01c8177138,name=LITTLEBRO,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:54218): You are not whitelisted on this server!
+[16:09:45] [Server thread/INFO]: com.mojang.authlib.GameProfile@50b5894e[id=d3f3c036-7605-33de-8a73-ae01c8177138,name=LITTLEBRO,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:54218) lost connection: You are not whitelisted on this server!
+[16:10:16] [Server thread/INFO]: Cody_Meep lost connection: Disconnected
+[16:10:16] [Server thread/INFO]: Cody_Meep left the game
+[16:10:16] [User Authenticator #2/INFO]: UUID of player Kdis is 5737757b-181b-37af-9935-bc3124a5ec74
+[16:10:16] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@39b4f6a5[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:38590): You are not whitelisted on this server!
+[16:10:16] [Server thread/INFO]: com.mojang.authlib.GameProfile@39b4f6a5[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:38590) lost connection: You are not whitelisted on this server!
+[16:10:42] [Async Chat Thread - #0/INFO]: <Ecaj> tag what happened to the diamonds in the chest did you use them
+[16:11:02] [Async Chat Thread - #0/INFO]: <Ecaj> the ones that bryce gave to us
+[16:14:09] [User Authenticator #3/INFO]: UUID of player Kdis is 5737757b-181b-37af-9935-bc3124a5ec74
+[16:14:09] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@1a680991[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34284): You are not whitelisted on this server!
+[16:14:09] [Server thread/INFO]: com.mojang.authlib.GameProfile@1a680991[id=5737757b-181b-37af-9935-bc3124a5ec74,name=Kdis,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34284) lost connection: You are not whitelisted on this server!
+[16:18:55] [Server thread/INFO]: Ecaj lost connection: Disconnected
+[16:18:55] [Server thread/INFO]: Ecaj left the game
+[16:23:30] [User Authenticator #4/INFO]: UUID of player I_LVE_FRSHMAN is 09339146-9730-3196-874f-18753a3591cc
+[16:23:30] [Server thread/INFO]: I_LVE_FRSHMAN[/0:0:0:0:0:0:0:1%0:52874] logged in with entity id 1732 at ([world]-154.50029794612806, 12.0, 58.111629937314575)
+[16:23:42] [Craft Scheduler Thread - 25/INFO]: [AuthMe] I_LVE_FRSHMAN logged in 0:0:0:0:0:0:0:1%0
+[16:24:13] [User Authenticator #4/INFO]: UUID of player LITTLEBRO is d3f3c036-7605-33de-8a73-ae01c8177138
+[16:24:13] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@42f338cc[id=d3f3c036-7605-33de-8a73-ae01c8177138,name=LITTLEBRO,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34882): You are not whitelisted on this server!
+[16:24:13] [Server thread/INFO]: com.mojang.authlib.GameProfile@42f338cc[id=d3f3c036-7605-33de-8a73-ae01c8177138,name=LITTLEBRO,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34882) lost connection: You are not whitelisted on this server!
+[16:29:48] [Async Chat Thread - #1/INFO]: <Taggert> yall, I need all the string everyone has
+[16:31:43] [User Authenticator #5/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:31:43] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@61d3c8a3[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:46048): You are not whitelisted on this server!
+[16:31:43] [Server thread/INFO]: com.mojang.authlib.GameProfile@61d3c8a3[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:46048) lost connection: You are not whitelisted on this server!
+[16:31:49] [User Authenticator #5/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:31:49] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@51e84c2a[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:48908): You are not whitelisted on this server!
+[16:31:49] [Server thread/INFO]: com.mojang.authlib.GameProfile@51e84c2a[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:48908) lost connection: You are not whitelisted on this server!
+[16:32:07] [User Authenticator #5/INFO]: UUID of player Mc__ is 63863c8c-c47b-371a-9096-09813efc1c75
+[16:32:07] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@6ce47a70[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36626): You are not whitelisted on this server!
+[16:32:07] [Server thread/INFO]: com.mojang.authlib.GameProfile@6ce47a70[id=63863c8c-c47b-371a-9096-09813efc1c75,name=Mc__,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:36626) lost connection: You are not whitelisted on this server!
+[16:32:41] [User Authenticator #5/INFO]: UUID of player Ecaj is 13a5e906-b91f-3791-a677-f8c5fc816d90
+[16:32:41] [Server thread/INFO]: Ecaj[/0:0:0:0:0:0:0:1%0:38416] logged in with entity id 2585 at ([world]-2.0771452933527086, 12.0, 23.58833365964988)
+[16:32:49] [Craft Scheduler Thread - 31/INFO]: [AuthMe] Ecaj logged in 0:0:0:0:0:0:0:1%0
