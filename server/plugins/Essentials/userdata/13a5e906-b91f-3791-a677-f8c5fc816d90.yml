@@ -16,15 +16,23 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765234736951
-  login: 1765233977086
+  logout: 1765383535980
+  login: 1765384361878
 money: '0'
 last-account-name: Ecaj
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: -10.300000011920929
+  x: -2.0771452933527086
+  y: 12.0
+  z: 23.58833365964988
+  yaw: 94.5068359375
+  pitch: 9.450212478637695
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.5
   y: 64.0
-  z: 169.30000001192093
-  yaw: 0.61236572265625
-  pitch: -1.0499966144561768
+  z: 196.5
+  yaw: -90.30209350585938
+  pitch: 32.99998474121094

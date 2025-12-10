@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: true
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765379684383
+  login: 1765379582650
+money: '0'
+last-account-name: KDIS
+logoutlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.300000011920929
+  y: 64.0
+  z: 196.38257174536537
+  yaw: -92.70217895507812
+  pitch: -3.6000523567199707
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.699999988079071
+  y: 64.0
+  z: 196.30000001192093
+  yaw: -77.10159301757812
+  pitch: 21.149948120117188
+jail: diddyparty

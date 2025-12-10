@@ -16,15 +16,24 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765234795901
-  login: 1765233384450
+  logout: 1765383016004
+  login: 1765382860244
 money: '0'
 last-account-name: Cody_Meep
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: 24.164504690107723
+  x: 31.070387667101237
+  y: 69.0
+  z: 224.87822706575497
+  yaw: -187.94529724121094
+  pitch: 10.6499662399292
+nickname: Bryce
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.300000011920929
   y: 64.0
-  z: 176.35017629322323
-  yaw: -319.1991271972656
-  pitch: -23.2499942779541
+  z: 196.5
+  yaw: -92.10208892822266
+  pitch: 5.699975490570068

@@ -125,6 +125,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2025-12-09 19:49:48 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/ladder": {
     "criteria": {
       "has_stick": "2025-12-01 18:02:01 +0000"
@@ -233,6 +239,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/pink_dye_from_red_bonemeal": {
+    "criteria": {
+      "has_bonemeal": "2025-12-09 22:48:32 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/dark_oak_planks": {
     "criteria": {
       "has_log2": "2025-12-01 18:00:41 +0000"
@@ -270,6 +282,8 @@
       "cooked_beef": "2025-12-04 15:57:36 +0000",
       "porkchop": "2025-12-03 15:23:30 +0000",
       "spider_eye": "2025-12-08 22:14:39 +0000",
+      "melon": "2025-12-09 19:57:03 +0000",
+      "bread": "2025-12-09 22:50:49 +0000",
       "rotten_flesh": "2025-12-01 18:19:27 +0000",
       "cooked_chicken": "2025-12-01 22:48:35 +0000",
       "carrot": "2025-12-08 17:16:39 +0000"
@@ -279,6 +293,12 @@
   "minecraft:recipes/tools/wooden_hoe": {
     "criteria": {
       "has_stick": "2025-12-01 18:02:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2025-12-09 21:52:29 +0000"
     },
     "done": true
   },
@@ -297,6 +317,12 @@
   "minecraft:recipes/misc/bucket": {
     "criteria": {
       "has_iron_ingot": "2025-12-01 22:56:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/speckled_melon": {
+    "criteria": {
+      "has_melon": "2025-12-09 19:49:48 +0000"
     },
     "done": true
   },
@@ -351,6 +377,12 @@
   "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
     "criteria": {
       "has_gravel": "2025-12-01 18:12:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/lime_dye": {
+    "criteria": {
+      "has_bonemeal": "2025-12-09 22:48:32 +0000"
     },
     "done": true
   },
@@ -564,6 +596,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/enchanting_table": {
+    "criteria": {
+      "has_obsidian": "2025-12-09 21:55:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/light_gray_dye_from_ink_bonemeal": {
     "criteria": {
       "has_black_dye": "2025-12-02 22:59:38 +0000"
@@ -657,6 +695,12 @@
   "minecraft:recipes/tools/diamond_hoe": {
     "criteria": {
       "has_diamond": "2025-12-08 19:51:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_nether_brick": {
+    "criteria": {
+      "has_nether_wart": "2025-12-09 21:52:29 +0000"
     },
     "done": true
   },
@@ -879,6 +923,12 @@
   "minecraft:nether/find_fortress": {
     "criteria": {
       "fortress": "2025-12-02 17:23:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_gray_bonemeal": {
+    "criteria": {
+      "has_bonemeal": "2025-12-09 22:48:32 +0000"
     },
     "done": true
   },
@@ -1110,6 +1160,12 @@
     },
     "done": true
   },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2025-12-09 21:55:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/brewing/brewing_stand": {
     "criteria": {
       "has_blaze_rod": "2025-12-02 17:33:53 +0000"
@@ -1197,6 +1253,7 @@
       "taiga": "2025-12-03 15:31:17 +0000",
       "taiga_hills": "2025-12-03 15:30:25 +0000",
       "birch_forest_hills": "2025-12-03 15:23:07 +0000",
+      "extreme_hills": "2025-12-09 17:52:15 +0000",
       "roofed_forest": "2025-12-01 17:59:19 +0000",
       "river": "2025-12-01 23:19:43 +0000"
     },
@@ -1376,6 +1433,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/melon_block": {
+    "criteria": {
+      "has_melon": "2025-12-09 19:49:48 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/stone_stairs": {
     "criteria": {
       "has_cobblestone": "2025-12-01 18:02:09 +0000"
@@ -1391,6 +1454,12 @@
   "minecraft:recipes/combat/diamond_boots": {
     "criteria": {
       "has_diamond": "2025-12-08 19:51:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal_from_block": {
+    "criteria": {
+      "has_the_recipe": "2025-12-09 22:48:32 +0000"
     },
     "done": true
   },
@@ -1451,6 +1520,12 @@
   "minecraft:recipes/decorations/light_gray_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2025-12-03 15:36:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bone_block": {
+    "criteria": {
+      "has_at_least_9_bonemeal": "2025-12-09 22:48:32 +0000"
     },
     "done": true
   }

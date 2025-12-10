@@ -77,6 +77,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/leather_helmet": {
+    "criteria": {
+      "has_leather": "2025-12-10 15:43:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/crafting_table": {
     "criteria": {
       "has_planks": "2025-12-01 22:25:43 +0000"
@@ -110,6 +116,12 @@
   "minecraft:recipes/redstone/trapdoor": {
     "criteria": {
       "has_planks": "2025-12-01 22:25:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2025-12-09 21:58:04 +0000"
     },
     "done": true
   },
@@ -276,6 +288,7 @@
       "porkchop": "2025-12-03 22:07:07 +0000",
       "apple": "2025-12-01 22:29:41 +0000",
       "potato": "2025-12-02 22:17:00 +0000",
+      "melon": "2025-12-09 22:08:19 +0000",
       "mutton": "2025-12-08 17:25:15 +0000",
       "bread": "2025-12-03 16:11:12 +0000",
       "cooked_chicken": "2025-12-02 17:18:12 +0000",
@@ -304,6 +317,12 @@
   "minecraft:recipes/misc/bucket": {
     "criteria": {
       "has_iron_ingot": "2025-12-01 22:41:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/speckled_melon": {
+    "criteria": {
+      "has_melon": "2025-12-09 21:58:04 +0000"
     },
     "done": true
   },
@@ -358,6 +377,12 @@
   "minecraft:recipes/building_blocks/hay_block": {
     "criteria": {
       "has_at_least_9_wheat": "2025-12-03 16:09:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_leggings": {
+    "criteria": {
+      "has_leather": "2025-12-10 15:43:52 +0000"
     },
     "done": true
   },
@@ -590,6 +615,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/black_bed": {
+    "criteria": {
+      "has_black_wool": "2025-12-10 15:25:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/gray_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2025-12-03 15:54:04 +0000"
@@ -599,6 +630,12 @@
   "minecraft:recipes/building_blocks/white_concrete_powder": {
     "criteria": {
       "has_gravel": "2025-12-02 16:28:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/item_frame": {
+    "criteria": {
+      "has_leather": "2025-12-10 15:43:52 +0000"
     },
     "done": true
   },
@@ -858,6 +895,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/black_carpet": {
+    "criteria": {
+      "has_black_wool": "2025-12-10 15:25:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/coal_block": {
     "criteria": {
       "has_at_least_9_coal": "2025-12-01 22:56:33 +0000"
@@ -945,6 +988,12 @@
   "minecraft:recipes/tools/lead": {
     "criteria": {
       "has_slime_ball": "2025-12-04 22:24:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_banner": {
+    "criteria": {
+      "has_black_wool": "2025-12-10 15:25:07 +0000"
     },
     "done": true
   },
@@ -1056,6 +1105,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/leather_chestplate": {
+    "criteria": {
+      "has_leather": "2025-12-10 15:43:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/compass": {
     "criteria": {
       "has_redstone": "2025-12-01 22:43:09 +0000"
@@ -1164,6 +1219,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/leather_boots": {
+    "criteria": {
+      "has_leather": "2025-12-10 15:43:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/transportation/jungle_boat": {
     "criteria": {
       "entered_water": "2025-12-01 22:25:55 +0000"
@@ -1245,6 +1306,12 @@
   "minecraft:recipes/combat/golden_leggings": {
     "criteria": {
       "has_gold_ingot": "2025-12-02 16:15:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon_block": {
+    "criteria": {
+      "has_melon": "2025-12-09 21:58:04 +0000"
     },
     "done": true
   },

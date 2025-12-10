@@ -1,4 +1,10 @@
 {
+  "minecraft:recipes/tools/fishing_rod": {
+    "criteria": {
+      "has_string": "2025-12-09 22:07:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/purple_stained_glass_pane": {
     "criteria": {
       "has_glass": "2025-12-02 17:46:30 +0000"
@@ -32,6 +38,12 @@
   "minecraft:recipes/combat/iron_sword": {
     "criteria": {
       "has_iron_ingot": "2025-12-01 21:37:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_wooden_slab": {
+    "criteria": {
+      "has_planks": "2025-12-09 18:14:24 +0000"
     },
     "done": true
   },
@@ -319,6 +331,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/fence_gate": {
+    "criteria": {
+      "has_planks": "2025-12-09 18:14:24 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/white_banner": {
     "criteria": {
       "has_white_wool": "2025-12-01 18:10:16 +0000"
@@ -352,6 +370,12 @@
   "minecraft:recipes/building_blocks/pink_concrete_powder": {
     "criteria": {
       "has_sand": "2025-12-01 22:12:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/bow": {
+    "criteria": {
+      "has_string": "2025-12-09 22:07:26 +0000"
     },
     "done": true
   },
@@ -526,6 +550,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/oak_stairs": {
+    "criteria": {
+      "has_planks": "2025-12-09 18:14:24 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/green_concrete_powder": {
     "criteria": {
       "has_sand": "2025-12-01 22:12:09 +0000"
@@ -627,6 +657,7 @@
       "zombie_villager": "2025-12-01 18:19:22 +0000",
       "skeleton": "2025-12-01 21:34:31 +0000",
       "zombie": "2025-12-01 18:08:55 +0000",
+      "spider": "2025-12-09 22:07:25 +0000",
       "creeper": "2025-12-01 21:42:03 +0000",
       "enderman": "2025-12-02 22:10:49 +0000"
     },
@@ -926,6 +957,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_log": "2025-12-09 18:14:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/blue_concrete_powder": {
     "criteria": {
       "has_sand": "2025-12-01 22:12:09 +0000"
@@ -950,6 +987,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/fence": {
+    "criteria": {
+      "has_planks": "2025-12-09 18:14:24 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/iron_axe": {
     "criteria": {
       "has_iron_ingot": "2025-12-01 21:37:08 +0000"
@@ -971,6 +1014,12 @@
   "minecraft:recipes/decorations/black_banner": {
     "criteria": {
       "has_black_wool": "2025-12-01 18:23:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tripwire_hook": {
+    "criteria": {
+      "has_string": "2025-12-09 22:07:26 +0000"
     },
     "done": true
   },
@@ -1052,6 +1101,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/string_to_wool": {
+    "criteria": {
+      "has_string": "2025-12-09 22:07:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/compass": {
     "criteria": {
       "has_redstone": "2025-12-02 18:00:22 +0000"
@@ -1084,6 +1139,7 @@
       "forest_hills": "2025-12-01 22:49:52 +0000",
       "plains": "2025-12-01 17:46:00 +0000",
       "taiga": "2025-12-01 21:45:23 +0000",
+      "redwood_taiga": "2025-12-09 18:09:39 +0000",
       "taiga_hills": "2025-12-01 21:45:57 +0000",
       "extreme_hills": "2025-12-01 21:46:49 +0000",
       "roofed_forest": "2025-12-01 18:09:58 +0000",
@@ -1262,6 +1318,12 @@
   "minecraft:recipes/tools/stone_axe": {
     "criteria": {
       "has_cobblestone": "2025-12-01 18:15:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/wooden_door": {
+    "criteria": {
+      "has_planks": "2025-12-09 18:14:24 +0000"
     },
     "done": true
   },

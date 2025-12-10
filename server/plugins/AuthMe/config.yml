@@ -273,13 +273,13 @@ settings:
         - help
     registration:
         # Enable registration on the server?
-        enabled: false
+        enabled: true
         # Send every X seconds a message to a player to
         # remind him that he has to login/register
         messageInterval: 10
         # Only registered and logged in players can play.
         # See restrictions for exceptions
-        force: false
+        force: true
         # Type of registration: PASSWORD or EMAIL
         # PASSWORD = account is registered with a password supplied by the user;
         # EMAIL = password is generated and sent to the email provided by the user.
@@ -294,7 +294,7 @@ settings:
         # Do not use with login feature below
         forceKickAfterRegister: false
         # Does AuthMe need to enforce a /login after a successful registration?
-        forceLoginAfterRegister: false
+        forceLoginAfterRegister: true
     # Enable to display the welcome message (welcome.txt) after a login
     # You can use colors in this welcome.txt + some replaced strings:
     # {PLAYER}: player name, {ONLINE}: display number of online players,

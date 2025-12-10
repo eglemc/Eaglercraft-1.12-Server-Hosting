@@ -16,15 +16,23 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765234697445
-  login: 1765232227497
+  logout: 1765382044515
+  login: 1765380951228
 money: '0'
 last-account-name: Coopy
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: -105.73981264044585
-  y: 71.0
-  z: 254.01729389630333
-  yaw: 265.516357421875
-  pitch: 17.549882888793945
+  x: 171.96443954425666
+  y: 65.0
+  z: 881.3911548194636
+  yaw: 211.1514434814453
+  pitch: 24.599651336669922
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.300000011920929
+  y: 64.0
+  z: 196.5175486776075
+  yaw: -99.60212707519531
+  pitch: 87.00000762939453

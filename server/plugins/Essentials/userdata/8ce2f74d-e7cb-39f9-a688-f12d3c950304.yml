@@ -16,15 +16,23 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765233866436
-  login: 1765231907885
+  logout: 1765321068548
+  login: 1765320140700
 money: '0'
 last-account-name: cheezjiz
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: 24.192405031506063
+  x: -3.8933108761642927
+  y: 68.0
+  z: 183.05440605061438
+  yaw: 356.4000244140625
+  pitch: 15.750000953674316
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.699999988079071
   y: 64.0
-  z: 324.96283172651226
-  yaw: 195.75120544433594
-  pitch: 22.199993133544922
+  z: 196.69999998807907
+  yaw: -88.65209197998047
+  pitch: 13.799983024597168

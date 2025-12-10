@@ -16,11 +16,19 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765234701607
-  login: 1765234357333
+  logout: 1765316717544
+  login: 1765316692231
 money: '0'
 last-account-name: penis
 logoutlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.300000011920929
+  y: 64.0
+  z: 196.4187210181189
+  yaw: -90.30209350585938
+  pitch: 32.99998474121094
+lastlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
   x: -24.296747600467704

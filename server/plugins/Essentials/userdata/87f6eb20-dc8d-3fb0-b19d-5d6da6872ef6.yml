@@ -16,15 +16,23 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765236879863
-  login: 1765236871334
+  logout: 1765382950955
+  login: 1765382903878
 money: '0'
 last-account-name: ABE
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: -126.79135827222818
-  y: 67.0
-  z: 354.3200847164855
-  yaw: -90.311279296875
-  pitch: 51.00007247924805
+  x: 4.1393524270756945
+  y: 75.0
+  z: 251.44790585161965
+  yaw: -281.8123779296875
+  pitch: 43.350215911865234
+lastlocation:
+  world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
+  world-name: world
+  x: -11.5
+  y: 64.0
+  z: 196.5
+  yaw: -81.75210571289062
+  pitch: 19.79998779296875

@@ -287,6 +287,8 @@
       "cooked_mutton": "2025-12-03 22:10:23 +0000",
       "cooked_beef": "2025-12-04 17:46:16 +0000",
       "apple": "2025-12-01 22:52:38 +0000",
+      "bread": "2025-12-10 15:52:05 +0000",
+      "cooked_chicken": "2025-12-09 18:19:42 +0000",
       "carrot": "2025-12-03 22:57:09 +0000"
     },
     "done": false
@@ -324,6 +326,12 @@
   "minecraft:recipes/redstone/hopper": {
     "criteria": {
       "has_iron_ingot": "2025-12-04 15:26:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coarse_dirt": {
+    "criteria": {
+      "has_gravel": "2025-12-09 18:16:47 +0000"
     },
     "done": true
   },
@@ -404,6 +412,12 @@
       "has_sand": "2025-12-01 22:50:32 +0000"
     },
     "done": true
+  },
+  "minecraft:husbandry/bred_all_animals": {
+    "criteria": {
+      "bred_cow": "2025-12-09 22:06:30 +0000"
+    },
+    "done": false
   },
   "minecraft:recipes/decorations/iron_bars": {
     "criteria": {
@@ -929,6 +943,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_flint": "2025-12-09 22:07:15 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/coal_block": {
     "criteria": {
       "has_at_least_9_coal": "2025-12-01 18:21:22 +0000"
@@ -1198,6 +1218,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_paper": "2025-12-09 22:50:12 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/stone_sword": {
     "criteria": {
       "has_cobblestone": "2025-12-01 18:19:31 +0000"
@@ -1309,6 +1335,12 @@
   "minecraft:recipes/building_blocks/polished_granite": {
     "criteria": {
       "has_stone": "2025-12-01 18:20:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/breed_an_animal": {
+    "criteria": {
+      "bred_cow": "2025-12-09 22:06:30 +0000"
     },
     "done": true
   },

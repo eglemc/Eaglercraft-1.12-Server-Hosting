@@ -16,15 +16,15 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1765234779982
-  login: 1765234562253
+  logout: 1765319876293
+  login: 1765318724796
 money: '0'
 last-account-name: My_Thick_Smurf
 logoutlocation:
   world: f6fc8542-5be9-4504-ab1e-2b9b207d1873
   world-name: world
-  x: -3.711674420108144
-  y: 67.0
-  z: 187.52883364528483
-  yaw: -30.1497802734375
-  pitch: 41.100013732910156
+  x: 52.406446453161614
+  y: 32.38505962877941
+  z: 2709.4479325655216
+  yaw: 136.94985961914062
+  pitch: -90.0
